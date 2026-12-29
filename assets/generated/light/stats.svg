@@ -79,7 +79,7 @@
 
   <g>
     <text x="148" y="114" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.5" fill="#647c9e">REPOSITORIES</text>
-    <text x="148" y="152" text-anchor="middle" class="sans" font-size="38" font-weight="800" fill="#0b162c">13</text>
+    <text x="148" y="152" text-anchor="middle" class="sans" font-size="38" font-weight="800" fill="#0b162c">14</text>
     <circle cx="148" cy="176" r="11" fill="#0284c7" fill-opacity="0.16" stroke="#0284c7" stroke-width="1.6" class="pulse"/>
     <circle cx="148" cy="176" r="4" fill="#0284c7" filter="url(#stat-light-soft-glow)"/>
   </g>
@@ -93,7 +93,7 @@
 
   <g>
     <text x="618" y="114" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.5" fill="#647c9e">CONTRIBUTIONS</text>
-    <text x="618" y="152" text-anchor="middle" class="sans" font-size="38" font-weight="800" fill="#0b162c">10</text>
+    <text x="618" y="152" text-anchor="middle" class="sans" font-size="38" font-weight="800" fill="#0b162c">12</text>
     <circle cx="618" cy="176" r="11" fill="#6d4aff" fill-opacity="0.16" stroke="#6d4aff" stroke-width="1.6" class="pulse"/>
     <circle cx="618" cy="176" r="4" fill="#6d4aff" filter="url(#stat-light-soft-glow)"/>
   </g>
@@ -104,5 +104,5 @@
     <circle cx="852" cy="176" r="11" fill="#0d9488" fill-opacity="0.16" stroke="#0d9488" stroke-width="1.6" class="pulse"/>
     <circle cx="852" cy="176" r="4" fill="#0d9488" filter="url(#stat-light-soft-glow)"/>
   </g>
-  <text x="500" y="212" text-anchor="middle" class="mono" font-size="10.5" letter-spacing="1.1" fill="#647c9e">PUBLIC GISTS · 3   •   BUILDING SINCE · 2020   •   5 ACTIVE DAYS</text>
+  <text x="500" y="212" text-anchor="middle" class="mono" font-size="10.5" letter-spacing="1.1" fill="#647c9e">PUBLIC GISTS · 3   •   BUILDING SINCE · 2020   •   6 ACTIVE DAYS</text>
 </svg>

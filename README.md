@@ -34,9 +34,9 @@
 <p><code>LIVE SIGNAL</code></p>
 
 <p>
-<strong>13</strong> repos<br/>
+<strong>14</strong> repos<br/>
 <strong>0</strong> stars<br/>
-<strong>10</strong> contributions<br/>
+<strong>12</strong> contributions<br/>
 <strong>3</strong> followers
 </p>
 
@@ -66,7 +66,7 @@
   <img src="./assets/generated/dark/stack.svg" width="100%" alt="Yohith technology spectrum" />
 </picture>
 
-<p align="center"><sub>HTML · JavaScript · CSS · TeX · Python · PHP · C++ · C · across public repositories — hardware, web &amp; scripting</sub></p>
+<p align="center"><sub>HTML · JavaScript · CSS · Python · TeX · PHP · C++ · C · across public repositories — hardware, web &amp; scripting</sub></p>
 
 <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
@@ -133,7 +133,7 @@
   <img src="./assets/generated/dark/heatmap.svg" width="100%" alt="Yohith contribution energy heatmap" />
 </picture>
 
-<p align="center"><sub>1 day current streak · 2 day longest streak · 5 active days</sub></p>
+<p align="center"><sub>2 day current streak · 2 day longest streak · 6 active days</sub></p>
 
 <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
