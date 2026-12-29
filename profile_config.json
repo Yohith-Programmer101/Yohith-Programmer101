@@ -1,0 +1,69 @@
+{
+  "username": "Yohith-Programmer101",
+  "display_name": "Yohith",
+  "wordmark_lines": ["YOHITH"],
+  "eyebrow_tag": "WOW PROFILE · YOHITH-PROGRAMMER101 · LIVE",
+  "role": "Student",
+  "location": "Tamil Nadu, India",
+  "tagline": "Building where circuits meet code, AI, and motion.",
+  "about_bio": "I'm a student from Tamil Nadu, India who likes turning curiosity into working prototypes — from fire-detecting Arduino circuits to AI-integrated web apps, with Python and visual storytelling along the way.",
+  "about_subnote": "Always learning, shipping practical builds, and experimenting across hardware, web, and video.",
+  "contact_heading": "Make something worth noticing",
+  "contact_copy": "Open to collaborating on electronics builds, AI-powered web experiments, and creative projects worth shipping.",
+  "focus_items": [
+    {
+      "name": "Electronics",
+      "status": "Active · Arduino & C++",
+      "note": "Sensors, fire detection systems & embedded builds"
+    },
+    {
+      "name": "AI-integrated Web Dev",
+      "status": "Current focus",
+      "note": "Smart interfaces, vibe-coded apps & full-stack web"
+    },
+    {
+      "name": "Video Editing",
+      "status": "Off-GitHub · Exploring",
+      "note": "Pacing, motion & storytelling (no repo yet)"
+    }
+  ],
+  "featured_repos": [
+    "Arduino-C",
+    "VibeCoded-Calculator",
+    "Yohith-Portfolio-V1",
+    "Arduino"
+  ],
+  "repo_overrides": {
+    "Arduino-C": {
+      "description": "Fire detecting system and embedded Arduino C/C++ builds.",
+      "label": "C++ / Arduino"
+    },
+    "VibeCoded-Calculator": {
+      "description": "First vibe-coded web app, deployed live on Surge.",
+      "label": "JS / CSS"
+    },
+    "Yohith-Portfolio-V1": {
+      "description": "Personal portfolio website built with HTML, CSS & JS.",
+      "label": "Web"
+    },
+    "Arduino": {
+      "description": "Hardware builds with sensors, servos, buzzers & PyFirmata.",
+      "label": "Arduino / Python"
+    }
+  },
+  "ignore_languages": ["Hack"],
+  "max_languages": 8,
+  "portrait_crop_bias_y": 0.22,
+  "portrait_contrast": 1.35,
+  "portrait_style": "original",
+  "socials": {
+    "website": "",
+    "linkedin": "",
+    "x": "",
+    "email": "",
+    "youtube": "",
+    "instagram": ""
+  },
+  "stack_caption_note": "across public repositories — hardware, web & scripting",
+  "highlights_caption": "Focus areas span code, circuits, and visual editing — not everything lives in a repo yet."
+}

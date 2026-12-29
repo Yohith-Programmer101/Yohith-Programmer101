@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="410" viewBox="0 0 1000 410" role="img">
+  
+  <defs>
+    <linearGradient id="const-light-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6f9ff"/>
+      <stop offset="100%" stop-color="#ebf2ff"/>
+    </linearGradient>
+    <radialGradient id="const-light-glow-a" cx="14%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#93c5fd" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#93c5fd" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="const-light-glow-b" cx="86%" cy="80%" r="52%">
+      <stop offset="0%" stop-color="#c4b5fd" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#c4b5fd" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="const-light-glow-c" cx="76%" cy="38%" r="36%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="const-light-accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1d6feb" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#0284c7" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#6d4aff" stop-opacity="0.9"/>
+    </linearGradient>
+    <pattern id="const-light-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#dde7f7" stroke-width="0.7" opacity="0.75"/>
+    </pattern>
+    <filter id="const-light-soft-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; }
+      @keyframes pulseSoft {
+        0%, 100% { opacity: 0.72; }
+        50% { opacity: 1; }
+      }
+      @keyframes spinSlow {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spinRev {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      @keyframes dashFlow {
+        from { stroke-dashoffset: 48; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes scanSweep {
+        0% { transform: translateY(0px); opacity: 0; }
+        15% { opacity: 0.22; }
+        85% { opacity: 0.22; }
+        100% { transform: translateY(316px); opacity: 0; }
+      }
+      .scan { animation: scanSweep 6.0s ease-in-out infinite; }
+      .pulse { animation: pulseSoft 3.6s ease-in-out infinite; }
+      .dash-flow { animation: dashFlow 6s linear infinite; }
+      .orbit-cw { transform-box: fill-box; transform-origin: center; animation: spinSlow 28s linear infinite; }
+      .orbit-ccw { transform-box: fill-box; transform-origin: center; animation: spinRev 38s linear infinite; }
+    </style>
+  </defs>
+  
+  <rect x="0.75" y="0.75" width="998.5" height="408.5" rx="18" fill="url(#const-light-bg)" stroke="#cbd9f0" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="997" height="407" rx="17" fill="url(#const-light-grid)"/>
+  <rect x="1.5" y="1.5" width="997" height="407" rx="17" fill="url(#const-light-glow-a)"/>
+  <rect x="1.5" y="1.5" width="997" height="407" rx="17" fill="url(#const-light-glow-b)"/>
+  <rect x="1.5" y="1.5" width="997" height="407" rx="17" fill="url(#const-light-glow-c)"/>
+  <rect x="28" y="1" width="944" height="2" rx="1" fill="url(#const-light-accent-line)" opacity="0.65"/>
+
+  <text x="44" y="42" class="mono" font-size="11" font-weight="600" letter-spacing="2" fill="#0284c7">PROJECT CONSTELLATION</text>
+  <text x="44" y="72" class="sans" font-size="25" font-weight="800" fill="#0b162c">A universe of work</text>
+  <text x="956" y="42" text-anchor="end" class="mono" font-size="10.5" letter-spacing="1.4" fill="#647c9e">4 FEATURED BUILDS</text>
+  <circle cx="110" cy="125" r="1.5" fill="#0284c7" opacity="0.35"/>
+  <circle cx="260" cy="108" r="1.2" fill="#0284c7" opacity="0.35"/>
+  <circle cx="430" cy="130" r="1.6" fill="#0284c7" opacity="0.35"/>
+  <circle cx="620" cy="114" r="1.3" fill="#0284c7" opacity="0.35"/>
+  <circle cx="820" cy="122" r="1.8" fill="#0284c7" opacity="0.35"/>
+  <circle cx="920" cy="168" r="1.2" fill="#0284c7" opacity="0.35"/>
+  <circle cx="88" cy="300" r="1.4" fill="#0284c7" opacity="0.35"/>
+  <circle cx="310" cy="352" r="1.6" fill="#0284c7" opacity="0.35"/>
+  <circle cx="540" cy="368" r="1.2" fill="#0284c7" opacity="0.35"/>
+  <circle cx="760" cy="354" r="1.7" fill="#0284c7" opacity="0.35"/>
+  <circle cx="915" cy="310" r="1.3" fill="#0284c7" opacity="0.35"/>
+  <circle cx="185" cy="224" r="1.1" fill="#0284c7" opacity="0.35"/>
+  <path d="M 500 238 Q 296.0 161.0 92 156" fill="none" stroke="#0284c7" stroke-width="1.4" stroke-dasharray="5 7" opacity="0.65" class="dash-flow"/>
+  <path d="M 500 238 Q 704.0 161.0 908 156" fill="none" stroke="#6d4aff" stroke-width="1.4" stroke-dasharray="5 7" opacity="0.65" class="dash-flow"/>
+  <path d="M 500 238 Q 307.0 318.0 114 326" fill="none" stroke="#0d9488" stroke-width="1.4" stroke-dasharray="5 7" opacity="0.65" class="dash-flow"/>
+  <path d="M 500 238 Q 693.0 318.0 886 326" fill="none" stroke="#1d6feb" stroke-width="1.4" stroke-dasharray="5 7" opacity="0.65" class="dash-flow"/>
+  <path d="M 92 156 Q 500 84 908 156" fill="none" stroke="#cbd9f0" stroke-width="1" stroke-dasharray="3 9" opacity="0.55"/>
+  <path d="M 114 326 Q 500 392 886 326" fill="none" stroke="#cbd9f0" stroke-width="1" stroke-dasharray="3 9" opacity="0.55"/>
+
+  <circle cx="500" cy="238" r="52" fill="none" stroke="#1d6feb" stroke-width="1" stroke-dasharray="3 6" opacity="0.5" class="orbit-cw"/>
+  <circle cx="500" cy="238" r="36" fill="#f4f8ff" stroke="#0284c7" stroke-width="1.8" filter="url(#const-light-soft-glow)"/>
+  <text x="500" y="236" text-anchor="middle" class="sans" font-size="13" font-weight="800" fill="#0b162c">YOHITH</text>
+  <text x="500" y="251" text-anchor="middle" class="mono" font-size="8.5" letter-spacing="1.2" fill="#0284c7">CORE</text>
+
+  <g>
+    <circle cx="92" cy="156" r="22" fill="#f4f8ff" stroke="#0284c7" stroke-width="1.6"/>
+    <circle cx="92" cy="156" r="27" fill="none" stroke="#0284c7" stroke-width="0.8" opacity="0.35"/>
+    <text x="92" y="160.5" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#0284c7">AC</text>
+    <rect x="122" y="122" width="220" height="68" rx="12" fill="#f4f8ff" stroke="#dce6f6" stroke-width="1"/>
+    <text x="136" y="147" class="sans" font-size="13.5" font-weight="700" fill="#0b162c">Arduino-C</text>
+    <text x="136" y="167" class="mono" font-size="10.5" fill="#0284c7">C++ / Arduino</text>
+    <text x="328" y="167" text-anchor="end" class="mono" font-size="10" fill="#647c9e">Jul 2026</text>
+    <rect x="136" y="178" width="32" height="2.5" rx="1.25" fill="#0284c7" opacity="0.85"/>
+  </g>
+
+  <g>
+    <circle cx="908" cy="156" r="22" fill="#f4f8ff" stroke="#6d4aff" stroke-width="1.6"/>
+    <circle cx="908" cy="156" r="27" fill="none" stroke="#6d4aff" stroke-width="0.8" opacity="0.35"/>
+    <text x="908" y="160.5" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#6d4aff">VC</text>
+    <rect x="658" y="122" width="220" height="68" rx="12" fill="#f4f8ff" stroke="#dce6f6" stroke-width="1"/>
+    <text x="672" y="147" class="sans" font-size="13.5" font-weight="700" fill="#0b162c">VibeCoded-Calculator</text>
+    <text x="672" y="167" class="mono" font-size="10.5" fill="#6d4aff">JS / CSS</text>
+    <text x="864" y="167" text-anchor="end" class="mono" font-size="10" fill="#647c9e">Jul 2026</text>
+    <rect x="672" y="178" width="32" height="2.5" rx="1.25" fill="#6d4aff" opacity="0.85"/>
+  </g>
+
+  <g>
+    <circle cx="114" cy="326" r="22" fill="#f4f8ff" stroke="#0d9488" stroke-width="1.6"/>
+    <circle cx="114" cy="326" r="27" fill="none" stroke="#0d9488" stroke-width="0.8" opacity="0.35"/>
+    <text x="114" y="330.5" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#0d9488">YP</text>
+    <rect x="144" y="292" width="220" height="68" rx="12" fill="#f4f8ff" stroke="#dce6f6" stroke-width="1"/>
+    <text x="158" y="317" class="sans" font-size="13.5" font-weight="700" fill="#0b162c">Yohith-Portfolio-V1</text>
+    <text x="158" y="337" class="mono" font-size="10.5" fill="#0d9488">Web</text>
+    <text x="350" y="337" text-anchor="end" class="mono" font-size="10" fill="#647c9e">Jul 2026</text>
+    <rect x="158" y="348" width="32" height="2.5" rx="1.25" fill="#0d9488" opacity="0.85"/>
+  </g>
+
+  <g>
+    <circle cx="886" cy="326" r="22" fill="#f4f8ff" stroke="#1d6feb" stroke-width="1.6"/>
+    <circle cx="886" cy="326" r="27" fill="none" stroke="#1d6feb" stroke-width="0.8" opacity="0.35"/>
+    <text x="886" y="330.5" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#1d6feb">A</text>
+    <rect x="636" y="292" width="220" height="68" rx="12" fill="#f4f8ff" stroke="#dce6f6" stroke-width="1"/>
+    <text x="650" y="317" class="sans" font-size="13.5" font-weight="700" fill="#0b162c">Arduino</text>
+    <text x="650" y="337" class="mono" font-size="10.5" fill="#1d6feb">Arduino / Python</text>
+    <text x="842" y="337" text-anchor="end" class="mono" font-size="10" fill="#647c9e">Aug 2021</text>
+    <rect x="650" y="348" width="32" height="2.5" rx="1.25" fill="#1d6feb" opacity="0.85"/>
+  </g>
+</svg>

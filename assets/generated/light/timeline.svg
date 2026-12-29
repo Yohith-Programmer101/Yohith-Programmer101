@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img">
+  
+  <defs>
+    <linearGradient id="tl-light-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6f9ff"/>
+      <stop offset="100%" stop-color="#ebf2ff"/>
+    </linearGradient>
+    <radialGradient id="tl-light-glow-a" cx="14%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#93c5fd" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#93c5fd" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tl-light-glow-b" cx="86%" cy="80%" r="52%">
+      <stop offset="0%" stop-color="#c4b5fd" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#c4b5fd" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tl-light-glow-c" cx="76%" cy="38%" r="36%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tl-light-accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1d6feb" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#0284c7" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#6d4aff" stop-opacity="0.9"/>
+    </linearGradient>
+    <pattern id="tl-light-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#dde7f7" stroke-width="0.7" opacity="0.75"/>
+    </pattern>
+    <filter id="tl-light-soft-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; }
+      @keyframes pulseSoft {
+        0%, 100% { opacity: 0.72; }
+        50% { opacity: 1; }
+      }
+      @keyframes spinSlow {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spinRev {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      @keyframes dashFlow {
+        from { stroke-dashoffset: 48; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes scanSweep {
+        0% { transform: translateY(0px); opacity: 0; }
+        15% { opacity: 0.22; }
+        85% { opacity: 0.22; }
+        100% { transform: translateY(316px); opacity: 0; }
+      }
+      .scan { animation: scanSweep 6.0s ease-in-out infinite; }
+      .pulse { animation: pulseSoft 3.6s ease-in-out infinite; }
+      .dash-flow { animation: dashFlow 6s linear infinite; }
+      .orbit-cw { transform-box: fill-box; transform-origin: center; animation: spinSlow 28s linear infinite; }
+      .orbit-ccw { transform-box: fill-box; transform-origin: center; animation: spinRev 38s linear infinite; }
+    </style>
+  </defs>
+  
+  <rect x="0.75" y="0.75" width="998.5" height="328.5" rx="18" fill="url(#tl-light-bg)" stroke="#cbd9f0" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="997" height="327" rx="17" fill="url(#tl-light-grid)"/>
+  <rect x="1.5" y="1.5" width="997" height="327" rx="17" fill="url(#tl-light-glow-a)"/>
+  <rect x="1.5" y="1.5" width="997" height="327" rx="17" fill="url(#tl-light-glow-b)"/>
+  <rect x="1.5" y="1.5" width="997" height="327" rx="17" fill="url(#tl-light-glow-c)"/>
+  <rect x="28" y="1" width="944" height="2" rx="1" fill="url(#tl-light-accent-line)" opacity="0.65"/>
+
+  <text x="44" y="42" class="mono" font-size="11" font-weight="600" letter-spacing="2" fill="#0284c7">PROJECT LAUNCH SEQUENCE</text>
+  <text x="44" y="72" class="sans" font-size="25" font-weight="800" fill="#0b162c">Where the work went next</text>
+  <text x="956" y="42" text-anchor="end" class="mono" font-size="10.5" letter-spacing="1.4" fill="#647c9e">CHRONOLOGICAL · LAST PUSH</text>
+  <line x1="72" y1="196" x2="928" y2="196" stroke="#1d6feb" stroke-width="1.6" stroke-dasharray="6 7" opacity="0.7" class="dash-flow"/>
+
+  <g>
+    <line x1="150.0" y1="196" x2="150.0" y2="170.0" stroke="#0d9488" stroke-width="1.3" opacity="0.8"/>
+    <circle cx="150.0" cy="196" r="8" fill="#f6f9ff" stroke="#0d9488" stroke-width="2.2"/>
+    <circle cx="150.0" cy="196" r="3" fill="#0d9488"/>
+    <rect x="44.0" y="86.0" width="212" height="84" rx="12" fill="#f4f8ff" stroke="#dce6f6" stroke-width="1"/>
+    <text x="58.0" y="106.0" class="mono" font-size="10" font-weight="600" fill="#0d9488">01 / Aug 2021</text>
+    <text x="58.0" y="126.0" class="sans" font-size="13.5" font-weight="700" fill="#0b162c">Arduino</text>
+    <text x="58.0" y="144.0" class="sans" font-size="10.8" fill="#3d5274">Hardware builds with sensors,</text>
+    <text x="58.0" y="158.0" class="sans" font-size="10.8" fill="#3d5274">servos,…</text>
+  </g>
+
+  <g>
+    <line x1="385.0" y1="196" x2="385.0" y2="222.0" stroke="#1d6feb" stroke-width="1.3" opacity="0.8"/>
+    <circle cx="385.0" cy="196" r="8" fill="#f6f9ff" stroke="#1d6feb" stroke-width="2.2"/>
+    <circle cx="385.0" cy="196" r="3" fill="#1d6feb"/>
+    <rect x="279.0" y="222.0" width="212" height="84" rx="12" fill="#f4f8ff" stroke="#dce6f6" stroke-width="1"/>
+    <text x="293.0" y="242.0" class="mono" font-size="10" font-weight="600" fill="#1d6feb">02 / Jul 2026</text>
+    <text x="293.0" y="262.0" class="sans" font-size="13.5" font-weight="700" fill="#0b162c">Yohith-Portfolio-V1</text>
+    <text x="293.0" y="280.0" class="sans" font-size="10.8" fill="#3d5274">Personal portfolio website</text>
+    <text x="293.0" y="294.0" class="sans" font-size="10.8" fill="#3d5274">built…</text>
+  </g>
+
+  <g>
+    <line x1="620.0" y1="196" x2="620.0" y2="170.0" stroke="#0284c7" stroke-width="1.3" opacity="0.8"/>
+    <circle cx="620.0" cy="196" r="8" fill="#f6f9ff" stroke="#0284c7" stroke-width="2.2"/>
+    <circle cx="620.0" cy="196" r="3" fill="#0284c7"/>
+    <rect x="514.0" y="86.0" width="212" height="84" rx="12" fill="#f4f8ff" stroke="#dce6f6" stroke-width="1"/>
+    <text x="528.0" y="106.0" class="mono" font-size="10" font-weight="600" fill="#0284c7">03 / Jul 2026</text>
+    <text x="528.0" y="126.0" class="sans" font-size="13.5" font-weight="700" fill="#0b162c">VibeCoded-Calculator</text>
+    <text x="528.0" y="144.0" class="sans" font-size="10.8" fill="#3d5274">First vibe-coded web app,</text>
+    <text x="528.0" y="158.0" class="sans" font-size="10.8" fill="#3d5274">deployed…</text>
+  </g>
+
+  <g>
+    <line x1="855.0" y1="196" x2="855.0" y2="222.0" stroke="#6d4aff" stroke-width="1.3" opacity="0.8"/>
+    <circle cx="855.0" cy="196" r="8" fill="#f6f9ff" stroke="#6d4aff" stroke-width="2.2"/>
+    <circle cx="855.0" cy="196" r="3" fill="#6d4aff"/>
+    <rect x="749.0" y="222.0" width="212" height="84" rx="12" fill="#f4f8ff" stroke="#dce6f6" stroke-width="1"/>
+    <text x="763.0" y="242.0" class="mono" font-size="10" font-weight="600" fill="#6d4aff">04 / Jul 2026</text>
+    <text x="763.0" y="262.0" class="sans" font-size="13.5" font-weight="700" fill="#0b162c">Arduino-C</text>
+    <text x="763.0" y="280.0" class="sans" font-size="10.8" fill="#3d5274">Fire detecting system and</text>
+    <text x="763.0" y="294.0" class="sans" font-size="10.8" fill="#3d5274">embedded…</text>
+  </g>
+</svg>
