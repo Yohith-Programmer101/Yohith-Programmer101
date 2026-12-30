@@ -1778,14 +1778,14 @@
 
   <g transform="translate(500.0, 442)">
     <text x="0" y="0" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#617da6">CONTRIBUTIONS</text>
-    <text x="0" y="34" class="sans" font-size="30" font-weight="800" fill="#f1f6ff">12</text>
+    <text x="0" y="34" class="sans" font-size="30" font-weight="800" fill="#f1f6ff">13</text>
     <text x="0" y="52" class="sans" font-size="11.5" fill="#617da6">last 12 months</text>
   </g>
   <circle cx="696.0" cy="466" r="3" fill="#4f8dff" opacity="0.65"/>
 
   <g transform="translate(724.0, 442)">
     <text x="0" y="0" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#617da6">FOLLOWERS</text>
-    <text x="0" y="34" class="sans" font-size="30" font-weight="800" fill="#f1f6ff">3</text>
+    <text x="0" y="34" class="sans" font-size="30" font-weight="800" fill="#f1f6ff">4</text>
     <text x="0" y="52" class="sans" font-size="11.5" fill="#617da6">since 2020</text>
   </g>
 </svg>

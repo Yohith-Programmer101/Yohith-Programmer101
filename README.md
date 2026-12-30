@@ -36,8 +36,8 @@
 <p>
 <strong>14</strong> repos<br/>
 <strong>0</strong> stars<br/>
-<strong>12</strong> contributions<br/>
-<strong>3</strong> followers
+<strong>13</strong> contributions<br/>
+<strong>4</strong> followers
 </p>
 
 </td>
