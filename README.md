@@ -133,7 +133,7 @@
   <img src="./assets/generated/dark/heatmap.svg" width="100%" alt="Yohith contribution energy heatmap" />
 </picture>
 
-<p align="center"><sub>2 day current streak · 2 day longest streak · 6 active days</sub></p>
+<p align="center"><sub>0 day current streak · 2 day longest streak · 6 active days</sub></p>
 
 <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
