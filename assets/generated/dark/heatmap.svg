@@ -266,9 +266,9 @@
   <circle cx="508.7" cy="206.0" r="2.1" fill="#162644"/>
   <circle cx="526.0" cy="98.0" r="2.1" fill="#162644"/>
   <circle cx="526.0" cy="116.0" r="2.1" fill="#162644"/>
-  <circle cx="526.0" cy="134.0" r="2.1" fill="#162644"/>
+  <circle cx="526.0" cy="134.0" r="7.2" fill="#b8f1ff" filter="url(#hm-dark-soft-glow)" class="pulse"/>
   <circle cx="526.0" cy="152.0" r="7.2" fill="#b8f1ff" filter="url(#hm-dark-soft-glow)" class="pulse"/>
-  <circle cx="526.0" cy="170.0" r="7.2" fill="#b8f1ff" filter="url(#hm-dark-soft-glow)" class="pulse"/>
+  <circle cx="526.0" cy="170.0" r="2.1" fill="#162644"/>
   <circle cx="526.0" cy="188.0" r="2.1" fill="#162644"/>
   <circle cx="526.0" cy="206.0" r="2.1" fill="#162644"/>
   <circle cx="543.3" cy="98.0" r="2.1" fill="#162644"/>
@@ -282,9 +282,9 @@
   <circle cx="560.7" cy="116.0" r="2.1" fill="#162644"/>
   <circle cx="560.7" cy="134.0" r="2.1" fill="#162644"/>
   <circle cx="560.7" cy="152.0" r="2.1" fill="#162644"/>
-  <circle cx="560.7" cy="170.0" r="2.1" fill="#162644"/>
+  <circle cx="560.7" cy="170.0" r="5.1" fill="#2b7de9" filter="url(#hm-dark-soft-glow)" class="pulse"/>
   <circle cx="560.7" cy="188.0" r="5.1" fill="#2b7de9" filter="url(#hm-dark-soft-glow)" class="pulse"/>
-  <circle cx="560.7" cy="206.0" r="5.1" fill="#2b7de9" filter="url(#hm-dark-soft-glow)" class="pulse"/>
+  <circle cx="560.7" cy="206.0" r="2.1" fill="#162644"/>
   <circle cx="578.0" cy="98.0" r="2.1" fill="#162644"/>
   <circle cx="578.0" cy="116.0" r="2.1" fill="#162644"/>
   <circle cx="578.0" cy="134.0" r="2.1" fill="#162644"/>
@@ -433,9 +433,9 @@
   <circle cx="924.7" cy="188.0" r="2.1" fill="#162644"/>
   <circle cx="924.7" cy="206.0" r="2.1" fill="#162644"/>
   <circle cx="942.0" cy="98.0" r="2.1" fill="#162644"/>
-  <circle cx="942.0" cy="116.0" r="2.1" fill="#162644"/>
+  <circle cx="942.0" cy="116.0" r="7.2" fill="#b8f1ff" filter="url(#hm-dark-soft-glow)" class="pulse"/>
   <circle cx="942.0" cy="134.0" r="7.2" fill="#b8f1ff" filter="url(#hm-dark-soft-glow)" class="pulse"/>
-  <circle cx="942.0" cy="152.0" r="7.2" fill="#b8f1ff" filter="url(#hm-dark-soft-glow)" class="pulse"/>
+  <circle cx="942.0" cy="152.0" r="2.1" fill="#162644"/>
   <circle cx="942.0" cy="170.0" r="2.1" fill="#162644"/>
   <circle cx="942.0" cy="188.0" r="2.1" fill="#162644"/>
   <circle cx="942.0" cy="206.0" r="2.1" fill="#162644"/>
